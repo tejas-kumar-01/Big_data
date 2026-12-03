@@ -1,0 +1,13 @@
+month,month_name,accident_count,total_casualties
+1,January,2435,2977
+2,February,2280,2754
+3,March,2539,3003
+4,April,2469,2855
+5,May,2572,2994
+6,June,2514,3007
+7,July,2498,3042
+8,August,2572,2962
+9,September,2441,2826
+10,October,2601,3105
+11,November,2441,2868
+12,December,2638,3095

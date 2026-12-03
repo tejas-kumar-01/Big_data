@@ -1,0 +1,11 @@
+accident_cause,accident_count,total_casualties,total_vehicles,percentage
+Speeding,6634,7925,15796,22.11
+Distracted Driving,5862,6853,13892,19.54
+Driving Under Influence,4214,5026,10126,14.05
+Reckless Driving,3562,4300,8488,11.87
+Bad Weather,3067,3450,7249,10.22
+Running Red Light,2374,2752,5650,7.91
+Vehicle Defect,1565,1862,3693,5.22
+Tailgating,1218,1457,2879,4.06
+Fatigue,936,1199,2247,3.12
+Road Hazard,568,664,1327,1.89

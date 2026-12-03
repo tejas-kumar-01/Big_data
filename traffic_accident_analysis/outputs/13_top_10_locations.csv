@@ -1,0 +1,11 @@
+location,city,state,accident_count,total_casualties,avg_vehicles,location_label
+River Rd & Bridge St,Dallas,TX,129,165,2.4108527131782944,"River Rd & Bridge St (Dallas, TX)"
+Boylston St & Tremont St,San Diego,CA,125,139,2.4,"Boylston St & Tremont St (San Diego, CA)"
+Pine St & 7th Ave,Miami,FL,125,168,2.624,"Pine St & 7th Ave (Miami, FL)"
+Airport Blvd & 12th St,Denver,CO,121,135,2.2975206611570247,"Airport Blvd & 12th St (Denver, CO)"
+Michigan Ave & Wacker Dr,New York,NY,121,146,2.487603305785124,"Michigan Ave & Wacker Dr (New York, NY)"
+Highway 101 Junction 4,Miami,FL,120,146,2.4166666666666665,"Highway 101 Junction 4 (Miami, FL)"
+Market St & 8th St,New York,NY,119,128,2.4873949579831933,"Market St & 8th St (New York, NY)"
+Grand Ave & 1st St,Philadelphia,PA,119,152,2.3529411764705883,"Grand Ave & 1st St (Philadelphia, PA)"
+Sunset Blvd & Vine St,San Antonio,TX,117,134,2.4786324786324787,"Sunset Blvd & Vine St (San Antonio, TX)"
+Main St & 5th Ave,Seattle,WA,117,172,2.427350427350427,"Main St & 5th Ave (Seattle, WA)"

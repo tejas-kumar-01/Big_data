@@ -1,0 +1,11 @@
+accident_cause,Fatal,Minor,Moderate,Severe
+Bad Weather,120,1713,898,336
+Distracted Driving,237,3181,1711,733
+Driving Under Influence,158,2230,1251,575
+Fatigue,41,492,260,143
+Reckless Driving,154,1892,1034,482
+Road Hazard,32,316,152,68
+Running Red Light,96,1327,646,305
+Speeding,262,3635,1856,881
+Tailgating,51,664,320,183
+Vehicle Defect,48,833,485,199
